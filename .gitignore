@@ -1,0 +1,10 @@
+
+# Ignore tailwind executable
+tailwindcss.exe
+
+# Ignore venv
+venv/
+
+# Ignore accidental piping
+Lib/
+Scripts/
